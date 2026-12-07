@@ -246,7 +246,14 @@ mod test {
 
     #[test]
     fn test_packet_data() {
-        let original_packet = rtp::packet::Packet::default();
+        let original_packet = rtp::packet::Packet {
+            header: rtp::header::Header {
+                // The version should be always 2: https://github.com/webrtc-rs/rtc/blob/faec193535109de6d2d3ce4fda5185e2f03c23ba/rtc-rtp/src/header.rs#L26-L27
+                version: 2,
+                ..Default::default()
+            },
+            ..Default::default()
+        };
         let original_layer = Layer {
             spatial_id: 1,
             temporal_id: 2,
