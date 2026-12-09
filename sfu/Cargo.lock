@@ -3194,9 +3194,9 @@ dependencies = [
 
 [[package]]
 name = "webrtc-sdp"
-version = "0.3.17"
+version = "0.3.18"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "f621fded8dbc9e43fcab63e78bdbdf47f7f26a73278d3768d37bbace8803eff6"
+checksum = "b2cc264661e22f504a9daced2eee8a3096e5f5f18de9aa12e3f548713c88c70f"
 dependencies = [
  "log",
  "url",
