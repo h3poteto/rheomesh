@@ -2080,7 +2080,7 @@ dependencies = [
 
 [[package]]
 name = "rheomesh"
-version = "0.9.0-beta.1"
+version = "0.9.0-beta.2"
 dependencies = [
  "actix",
  "actix-cors",
