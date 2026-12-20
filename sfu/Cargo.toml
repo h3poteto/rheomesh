@@ -36,7 +36,7 @@ uuid = { version = "1.8", features = ["v4"] }
 webrtc = "0.21.3"
 rtc = "0.21.3"
 webrtc-sdp = "0.3.15"
-actix-web = { version = "4.9", optional = true }
+actix-web = { version = "4.9", default-features = false, optional = true }
 async-trait = "0.1.89"
 nom = "8.0.0"
 
