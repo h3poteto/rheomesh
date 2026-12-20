@@ -3157,9 +3157,9 @@ dependencies = [
 
 [[package]]
 name = "webrtc"
-version = "0.21.3"
+version = "0.21.4"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "1a8ba0acafdbdc596ab709040cc97cb96866e702e1588e738ec2d414bb159ac0"
+checksum = "96c51aba7ffa10fc9627b5bb6867cdb3f26ce3799b115ab7f898a825ccfdf2c3"
 dependencies = [
  "async-broadcast",
  "async-channel",
@@ -3170,6 +3170,7 @@ dependencies = [
  "log",
  "quinn-udp",
  "rtc",
+ "socket2",
  "tokio",
 ]
 
