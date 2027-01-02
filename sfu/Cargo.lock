@@ -348,7 +348,7 @@ dependencies = [
  "nom 7.1.3",
  "num-traits",
  "rusticata-macros",
- "thiserror 2.0.21",
+ "thiserror 2.0.32",
  "time",
 ]
 
@@ -2102,7 +2102,7 @@ dependencies = [
  "serde_json",
  "strum",
  "strum_macros",
- "thiserror 2.0.21",
+ "thiserror 2.0.32",
  "tokio",
  "tokio-util",
  "tracing",
@@ -2209,7 +2209,7 @@ dependencies = [
  "ring",
  "sha1 0.10.6",
  "subtle",
- "thiserror 2.0.21",
+ "thiserror 2.0.32",
  "zeroize",
 ]
 
@@ -2303,7 +2303,7 @@ dependencies = [
  "rand 0.10.5",
  "rtc-rtp",
  "rtc-shared",
- "thiserror 2.0.21",
+ "thiserror 2.0.32",
 ]
 
 [[package]]
@@ -2342,7 +2342,7 @@ dependencies = [
  "rtc-shared",
  "rustc-hash",
  "slab",
- "thiserror 2.0.21",
+ "thiserror 2.0.32",
 ]
 
 [[package]]
@@ -2368,7 +2368,7 @@ dependencies = [
  "rand 0.10.5",
  "serde",
  "substring",
- "thiserror 2.0.21",
+ "thiserror 2.0.32",
  "url",
  "winapi",
 ]
@@ -2757,11 +2757,11 @@ dependencies = [
 
 [[package]]
 name = "thiserror"
-version = "2.0.21"
+version = "2.0.32"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "09e52cb86a36cede5cb101bf8908837b3e4c6e5e59fe7fd85c23fb56200d189e"
+checksum = "9e8694ddce8283bcba300341399ee0ec1700ca7765170f9b03f85e5ec829a35c"
 dependencies = [
- "thiserror-impl 2.0.21",
+ "thiserror-impl 2.0.32",
 ]
 
 [[package]]
@@ -2777,13 +2777,14 @@ dependencies = [
 
 [[package]]
 name = "thiserror-impl"
-version = "2.0.21"
+version = "2.0.32"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "fe5197923287db20a58125f0bc85c062f7f2c892de97b18c356f9efb14b28524"
+checksum = "dfb610aeb9fc84e5366be6490386efb0ea1525a3a194ddb143c6b2bfe6478a79"
 dependencies = [
  "proc-macro2",
  "quote",
  "syn 3.0.5",
+ "unicode-ident",
 ]
 
 [[package]]
@@ -3428,7 +3429,7 @@ dependencies = [
  "oid-registry 0.8.1",
  "ring",
  "rusticata-macros",
- "thiserror 2.0.21",
+ "thiserror 2.0.32",
  "time",
 ]
 
